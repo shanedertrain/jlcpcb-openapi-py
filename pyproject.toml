@@ -7,7 +7,7 @@ name = "jlcpcb-openapi"
 version = "0.1.0"
 description = "Unofficial read-only client for the JLCPCB Open Platform Components API (stock, prices, part data)"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "LicenseRef-MITNC-1.0"}
 requires-python = ">=3.9"
 dependencies = []
 
